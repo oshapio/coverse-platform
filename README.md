@@ -15,7 +15,7 @@ the first time you run it.
 ## Setup
 
 ```bash
-git clone git@github.com:oshapio/coverse-platform.git
+git clone https://github.com/oshapio/coverse-platform.git
 cd coverse-platform
 pip install -e .
 ```
